@@ -2,7 +2,7 @@
 
 Fall 2023  
 
-Java implementations of selected projects and exercises from [_Data Structures and Abstractions with Java_](https://www.pearson.com/en-us/subject-catalog/p/data-structures-and-abstractions-with-java/P200000003380) by Frank M. Carrano and Timothy M. Henry. Each top-level folder is a self-contained assignment with interfaces, implementation classes, and a driver.
+Java implementations of selected projects and exercises from Data Structures and Abstractions with Java by Frank M. Carrano and Timothy M. Henry. Each top-level folder is a self-contained assignment with interfaces, implementation classes, and a driver.
 
 ## Projects
 
