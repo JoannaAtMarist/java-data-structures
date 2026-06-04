@@ -1,0 +1,7 @@
+# Ignore class files and VS Code settings
+*.class
+.vscode/
+bin/
+out/
+.DS_Store
+*.log
